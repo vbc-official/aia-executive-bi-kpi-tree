@@ -1,0 +1,17 @@
+{
+  "name": "aia-executive-bi-kpi-tree",
+  "displayName": "Thiết kế Cây chỉ số KPI và Dashboard quản trị điều hành doanh nghiệp (BI)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-executive-bi-kpi-tree",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế Cây chỉ số KPI và Dashboard quản trị điều hành doanh nghiệp (BI) - Xây dựng cây chỉ số KPI (KPI Driver Tree) liên kết từ mục tiêu tài chính cấp công | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-executive-bi-kpi-tree cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-executive-bi-kpi-tree"
+  ]
+}
